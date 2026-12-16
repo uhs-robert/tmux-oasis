@@ -411,6 +411,7 @@ set -g @oasis_temp_crit "80"        # crit state at or above this many degrees C
 1. Dark variant: Create `themes/dark/oasis_<name>_dark.conf`
 2. Light variants: Create `themes/light/[1-5]/oasis_<name>_light_[1-5].conf` (5 brightness levels)
 3. Define all the `@thm_*` color variables in each variant file
+   This includes `@thm_float_fg`, `@thm_float_bg`, `@thm_float_border` and `@thm_select_bg`: without them, menus and popups fail with "invalid style".
 4. Set `@oasis_flavor` to your new variant to test it
 
 > [!TIP]
